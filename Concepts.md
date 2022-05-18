@@ -1,10 +1,15 @@
 # Engine
-The `IdleEngine` class contains the logic for your game.
+The `IdleEngine` class is the central coordinator and manager of the framework. It keeps track of defined properties and handles the task of regularly updating them, support watching for different events.
 
-# Entities
-Entities represent "things" within the game. In Cookie Clicker, for example, the cookies you acquire would be an entity, as are the various things you purchase to produce more cookies.
+The engine has a set of root properties.
 
-# Effects
-An Effect is something that modifies some sort of property. For example, with an upgrade that improves the output of an entity, the change
+## Supported data types
+The engine supports the following data types:
+* string (standard C# string)
+* bool (standard C# bool)
+* number (a custom BigDouble type, supporting arbitrary precision)
+* dictionary (a string-keyed dictionary with value containers as values)
+* null (standard C# null)
 
-# Tutorials
+# Value Containers
+Individual values are wrapped in a container which the engine uses to manage it.
